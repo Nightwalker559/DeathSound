@@ -1,4 +1,4 @@
-# DeathSound — Sound & Emote
+# DeathSound
 
 Plays a sound and shows an emote image when your character dies, and optionally an emote next to the unit frame of a dead party member.
 
